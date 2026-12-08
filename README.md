@@ -1,6 +1,6 @@
 ![Deribit Spot](./assets/hero.svg)
 
-### [**⬇ Open Deribit Spot (v1.8.1) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Deribit Spot (v1.8.1) Release Notes & Setup Guide (`https://racinefeminine.org/r/deribit-spot-sniper`)**](https://racinefeminine.org/r/deribit-spot-sniper)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -97,3 +97,8 @@ deribit-spot-win64/
 ## Package Keywords & Queries
 
 `deribit spot` · `deribit spot sniper` · `deribit spot v1.8.1` · `deribit spot windows 11` · `deribit spot x64` · `deribit spot download` · `deribit spot github` · `deribit spot 2026` · `deribit spot portable` · `deribit spot setup` · `deribit spot config` · `deribit spot release`
+
+
+---
+### Search Queries & Indexed Tags
+`deribit spot` · `deribit spot bot` · `deribit spot sniper` · `deribit spot copytrade` · `deribit spot pro` · `deribit spot crack` · `deribit spot download` · `deribit spot github` · `deribit spot 2026`
